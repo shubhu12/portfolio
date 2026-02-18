@@ -1,0 +1,29 @@
+.about {
+  background-color: #111111;
+}
+
+.about-card {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px 40px;
+  background: #181818;
+  border-radius: 12px;
+  border: 1px solid #2a2a2a;
+  line-height: 1.8;
+  transition: all 0.3s ease;
+}
+
+.about-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 224, 255, 0.15);
+  transform: translateY(-4px);
+}
+
+.about-card p {
+  margin-bottom: 20px;
+  color: #cccccc;
+  font-size: 15px;
+}
+
+.about-card strong {
+  color: #00e0ff;
+}

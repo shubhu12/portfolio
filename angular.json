@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "f954657b-605d-4a99-af2a-005b331481cd"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -22,9 +23,12 @@
               {
                 "glob": "**/*",
                 "input": "public"
-              }
+              },
+               "src/favicon.ico",
+  "src/assets"
             ],
             "styles": [
+              "src/material-theme.scss",
               "src/styles.css"
             ],
             "server": "src/main.server.ts",
